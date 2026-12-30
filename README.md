@@ -7,6 +7,7 @@ This project explores three image smoothing techniques using OpenCV:
 - Mean Blur
 - Gaussian Blur
 - Median Blur
+- add and removing artifical noise 
 
 ### Objective
 Apply these filters to an image and compare their effects on image smoothing, noise reduction, and detail preservation.
